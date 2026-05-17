@@ -1,0 +1,566 @@
+body {
+  margin: 0;
+  font-family:
+    -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen", "Ubuntu",
+    "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family:
+    source-code-pro, Menlo, Monaco, Consolas, "Courier New", monospace;
+}
+.nav-link {
+  margin-left: 40px;
+}
+.footer-list a {
+  text-decoration: none;
+  color: black;
+  opacity: 0.5;
+  display: inline-block;
+  margin-bottom: 10px;
+}
+.footer-links a:hover {
+  color: #387ed1;
+  opacity: 1;
+  transition: 0.3s;
+}
+.footer-paragraph {
+  font-size: 0.7rem;
+  padding: 2.5rem;
+}
+.footer-paragraph a {
+  color: blue;
+  font-weight: 500;
+  opacity: 0.6;
+  text-decoration: none;
+}
+.footer-bottom-links .col a p {
+  font-size: 0.8rem;
+  margin: none;
+  padding: none;
+}
+.footer-bottom-links .col a {
+  text-decoration: none;
+}
+.footer-socials i {
+  margin: 0.75rem;
+  opacity: 0.7;
+}
+.universe img {
+  width: 50%;
+  text-align: center;
+  margin-bottom: 20px;
+}
+.universe-boxes {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  margin: 30px 0 30px 0;
+  min-height: 200px;
+}
+.universe-boxes p {
+  opacity: 0.8;
+  font-size: 0.8rem;
+  text-align: center;
+}
+.pricing-hero img {
+  width: 60%;
+  text-align: center;
+}
+.pricing-hero {
+  text-align: center;
+}
+
+.pricing-tabs {
+  display: flex;
+  gap: 0;
+  border-bottom: 1px solid #ddd;
+  margin-bottom: 0;
+}
+
+.tab-button {
+  padding: 15px 30px;
+  background: none;
+  border: none;
+  border-bottom: 3px solid transparent;
+  color: #666;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.tab-button:hover {
+  color: #387ed1;
+}
+
+.tab-button.active {
+  color: #387ed1;
+  border-bottom-color: #387ed1;
+  font-weight: 500;
+}
+
+.pricing-table-container {
+  border: 1px solid #ddd;
+  border-top: none;
+  overflow-x: auto;
+}
+
+.pricing-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.pricing-table th {
+  background-color: #f8f9fa;
+  padding: 20px;
+  text-align: left;
+  font-weight: 500;
+  border-bottom: 1px solid #ddd;
+}
+
+.pricing-table td {
+  padding: 20px;
+  border-bottom: 1px solid #eee;
+  vertical-align: top;
+}
+
+.pricing-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.category-cell {
+  font-weight: 500;
+  color: #333;
+  width: 200px;
+}
+
+.pricing-table td > div > div {
+  margin-bottom: 5px;
+}
+
+.pricing-table td > div > div:last-child {
+  margin-bottom: 0;
+}
+
+/* Charges section of pricing component */
+.charges-section {
+  margin-bottom: 50px;
+}
+
+.charges-section h3 {
+  font-size: 1.5rem;
+  font-weight: 500;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.charges-table {
+  width: 100%;
+  border-collapse: collapse;
+  border: 1px solid #e0e0e0;
+}
+
+.charges-table thead {
+  background-color: #f8f9fa;
+}
+
+.charges-table th {
+  padding: 15px 20px;
+  text-align: left;
+  font-weight: 500;
+  color: #333;
+  border-bottom: 1px solid #e0e0e0;
+  font-size: 0.9rem;
+}
+
+.charges-table td {
+  padding: 15px 20px;
+  border-bottom: 1px solid #f0f0f0;
+  color: #555;
+}
+
+.charges-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.charges-table tbody tr:hover {
+  background-color: #fafafa;
+}
+
+.badge-free {
+  background-color: #4caf50;
+  color: white;
+  padding: 4px 12px;
+  border-radius: 3px;
+  font-size: 0.75rem;
+  font-weight: 500;
+  text-transform: uppercase;
+}
+
+/* ChargesExplained of pricing component */
+.charge-item h5 {
+  font-size: 1rem;
+  font-weight: 500;
+  color: #333;
+  margin-bottom: 12px;
+}
+
+.charge-item p {
+  font-size: 0.9rem;
+  color: #666;
+  line-height: 1.6;
+  margin-bottom: 10px;
+}
+
+.charge-item ul {
+  padding-left: 20px;
+  margin-bottom: 10px;
+}
+
+.charge-item ul li {
+  font-size: 0.9rem;
+  color: #666;
+  line-height: 1.6;
+  margin-bottom: 8px;
+}
+
+.charge-item:last-child {
+  margin-bottom: 0;
+}
+
+.supportHero {
+  background-color: rgb(56, 126, 209);
+  color: white;
+}
+.supportHero a {
+  color: white;
+}
+
+.supportWrapper {
+  display: flex;
+  justify-content: space-between;
+  margin: 0 150px;
+}
+.supportHero input {
+  padding: 15px 20px;
+  width: 100%;
+  font-size: 18px;
+  border-radius: 7px;
+  border: none;
+}
+.login-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 100vh;
+  background-color: #ffffff;
+  font-family:
+    -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial,
+    sans-serif;
+  color: #444444;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.login-header {
+  margin-top: 40px;
+  margin-bottom: 20px;
+}
+
+.login-logo-text {
+  font-size: 24px;
+  font-weight: 700;
+  color: #387ed1; /* Minimalist blue accent */
+  letter-spacing: 0.5px;
+}
+
+.login-card {
+  width: 100%;
+  max-width: 380px;
+  padding: 40px 30px;
+  background-color: #ffffff;
+  border: 1px solid #eeeeee;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+.login-title {
+  font-size: 22px;
+  font-weight: 500;
+  text-align: center;
+  margin-top: 0;
+  margin-bottom: 35px;
+  color: #444444;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.login-input-group {
+  position: relative;
+}
+
+.login-input {
+  width: 100%;
+  padding: 12px 15px;
+  font-size: 14px;
+  border: 1px solid #e0e0e0;
+  border-radius: 4px;
+  outline: none;
+  color: #444444;
+  background-color: #ffffff;
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+  box-sizing: border-box;
+}
+
+/* Added focus ring mirroring Zerodha's fine borders */
+.login-input:focus {
+  border-color: #387ed1;
+  box-shadow: 0 0 0 1px #387ed1;
+}
+
+.login-submit-btn {
+  width: 100%;
+  padding: 12px;
+  font-size: 15px;
+  font-weight: 500;
+  background-color: #387ed1;
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  margin-top: 10px;
+}
+
+.login-submit-btn:hover {
+  background-color: #2b6cb0;
+}
+
+.login-footer-links {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.login-link {
+  font-size: 13px;
+  color: #9b9b9b;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.login-link:hover {
+  color: #387ed1;
+}
+
+.login-footer {
+  margin-bottom: 20px;
+}
+
+.login-footer-text {
+  font-size: 12px;
+  color: #9b9b9b;
+  text-align: center;
+  margin: 0;
+}
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&display=swap");
+
+/* ── Auth Page Layout ── */
+.zd-auth-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f5f7fa;
+  padding: 24px 16px;
+  font-family: "DM Sans", sans-serif;
+}
+
+/* ── Card ── */
+.zd-auth-card {
+  background: #ffffff;
+  border-radius: 14px;
+  border: 1px solid #e4e8ef;
+  padding: 40px 36px;
+  width: 100%;
+  max-width: 400px;
+}
+
+/* ── Logo ── */
+.zd-auth-logo {
+  font-size: 22px;
+  font-weight: 600;
+  color: #387ed1;
+  letter-spacing: -0.4px;
+  margin-bottom: 28px;
+}
+
+.zd-auth-logo span {
+  color: #bbb;
+}
+
+/* ── Headings ── */
+.zd-auth-title {
+  font-size: 20px;
+  font-weight: 600;
+  color: #1a1a1a;
+  margin-bottom: 4px;
+}
+
+.zd-auth-sub {
+  font-size: 13.5px;
+  color: #888;
+  margin-bottom: 28px;
+}
+
+/* ── Fields ── */
+.zd-field {
+  margin-bottom: 18px;
+}
+
+.zd-field label {
+  display: block;
+  font-size: 13px;
+  font-weight: 500;
+  color: #555;
+  margin-bottom: 6px;
+}
+
+.zd-field input {
+  width: 100%;
+  height: 44px;
+  border: 1.5px solid #dde2e8;
+  border-radius: 8px;
+  padding: 0 14px;
+  font-size: 14px;
+  font-family: "DM Sans", sans-serif;
+  color: #1a1a1a;
+  background: #fff;
+  outline: none;
+  transition:
+    border-color 0.15s,
+    box-shadow 0.15s;
+}
+
+.zd-field input:focus {
+  border-color: #387ed1;
+  box-shadow: 0 0 0 3px rgba(56, 126, 209, 0.1);
+}
+
+.zd-field input.zd-invalid {
+  border-color: #e24b4a;
+}
+
+.zd-field input.zd-invalid:focus {
+  box-shadow: 0 0 0 3px rgba(226, 75, 74, 0.1);
+}
+
+/* ── Error text ── */
+.zd-err {
+  display: block;
+  font-size: 12px;
+  color: #e24b4a;
+  margin-top: 5px;
+}
+
+/* ── Password toggle ── */
+.zd-pw-wrap {
+  position: relative;
+}
+
+.zd-pw-wrap input {
+  padding-right: 44px;
+}
+
+.zd-eye-btn {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  padding: 0;
+  line-height: 1;
+  color: #aaa;
+  transition: color 0.15s;
+}
+
+.zd-eye-btn:hover {
+  color: #387ed1;
+}
+
+/* ── Forgot password ── */
+.zd-forgot-wrap {
+  text-align: right;
+  margin-top: -10px;
+  margin-bottom: 18px;
+}
+
+.zd-forgot-wrap a {
+  font-size: 13px;
+  color: #387ed1;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.zd-forgot-wrap a:hover {
+  text-decoration: underline;
+}
+
+/* ── Submit button ── */
+.zd-auth-btn {
+  width: 100%;
+  height: 46px;
+  background: #387ed1;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  font-family: "DM Sans", sans-serif;
+  cursor: pointer;
+  margin-top: 8px;
+  transition:
+    background 0.15s,
+    transform 0.1s;
+}
+
+.zd-auth-btn:hover {
+  background: #2b6bb8;
+}
+
+.zd-auth-btn:active {
+  transform: scale(0.99);
+}
+
+/* ── Footer ── */
+.zd-auth-footer {
+  text-align: center;
+  font-size: 13px;
+  color: #888;
+  margin-top: 20px;
+}
+
+.zd-auth-footer a {
+  color: #387ed1;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.zd-auth-footer a:hover {
+  text-decoration: underline;
+}
