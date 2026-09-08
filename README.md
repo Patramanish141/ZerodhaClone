@@ -4,16 +4,6 @@ A full-stack stock trading dashboard clone built with React, Node.js, Express, a
 
 ---
 
-## 🖥️ Live Demo
-
-| App | URL |
-|---|---|
-| Frontend (Login/Signup) | _coming soon_ |
-| Dashboard | _coming soon_ |
-| Backend API | _coming soon_ |
-
----
-
 ## 📁 Project Structure
 
 ```
